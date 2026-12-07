@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi, I'm Mohammed Favas V 👋
 
-<!--
-**mohammedfavasv0-hue/mohammedfavasv0-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Accountant | CMA Intermediate (ICMAI) | Abu Dhabi, UAE | Available immediately**
 
-Here are some ideas to get you started:
+I have 3+ years in accounts, covering bookkeeping, bank reconciliation, MIS reporting, month-end and year-end closing, and ERP migration, at a solar company with wholesale, retail, projects and small-scale manufacturing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also build **AI-assisted automation tools** that fix the problems I faced in daily accounting work.
+
+#### 💼 What I do
+- Bookkeeping, AR/AP and bank reconciliation
+- Month-end and year-end closing, audit support
+- MIS reports, budget vs actual, project profitability
+- Payroll, accruals and prepayments
+- ERP: Zoho Books, Tally (migrated Acro BIS → Zoho Books → ROWBEST)
+
+#### 🚀 Projects
+| Project | What it does |
+|---|---|
+| **[PayrollPilot](https://github.com/mohammedfavasv0-hue/payrollpilot)** | AI-assisted UAE payroll: WPS file, payslips, incentives, gratuity and journal entries |
+| SolarFlow *(in progress)* | Operations app for a solar company: enquiry → quotation → project → AMC |
+| Books Autopilot *(in progress)* | Junior-accountant checks on Zoho Books data |
+
+#### 🛠 Tools
+Zoho Books · Tally · Advanced Excel (Power Query, Pivot, SUMIFS) · Power BI · SQL
+
+#### 📫 Contact
+[LinkedIn: Mohammed Favas V](https://www.linkedin.com/in/mohammed-favas-v-6bbb62284/)
